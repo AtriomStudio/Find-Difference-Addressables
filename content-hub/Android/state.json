@@ -1,0 +1,82 @@
+{
+    "schema": 1,
+    "channels": [
+        {
+            "name": "production",
+            "playerVersion": "0.3.0",
+            "current": "20261227-202329",
+            "history": [],
+            "updatedUtc": "2026-12-27T21:11:16.7258843Z"
+        }
+    ],
+    "releases": [
+        {
+            "id": "20261227-202329",
+            "kind": "full",
+            "baseId": "",
+            "playerVersion": "0.3.0",
+            "catalog": [
+                "catalog_0.3.0.bin",
+                "catalog_0.3.0.hash"
+            ],
+            "publishedUtc": "2026-12-27T21:11:16.7239579Z"
+        }
+    ],
+    "files": [
+        "catalogs/20261227-202329/Android/catalog_0.3.0.bin",
+        "catalogs/20261227-202329/Android/catalog_0.3.0.hash",
+        "objects/Android/campaign_catalog_assets_all_37347ebb5b77f170c75df8c0bb30d727.bundle",
+        "objects/Android/levels_pack_001_assets_all_eadd131b378f957824aa6f7dc9449111.bundle",
+        "objects/Android/levels_pack_002_assets_all_b9e29f0d325521da2d6c31059954bd5b.bundle",
+        "objects/Android/levels_pack_003_assets_all_5b813b60248cbbf003e82d40e2f78d6b.bundle",
+        "objects/Android/levels_pack_004_assets_all_bd30f22a5ba2fa703fb13e8707ba6b92.bundle",
+        "objects/Android/levels_pack_005_assets_all_a1f72c35c8caacc267ae1c034201d914.bundle",
+        "objects/Android/levels_pack_006_assets_all_9be9bd83c792b2073c880fca53c4b6e1.bundle",
+        "objects/Android/levels_pack_007_assets_all_d7684d1bc9bc8a0d7a87c911ce536a4e.bundle",
+        "objects/Android/levels_pack_008_assets_all_2db1a62afaab2d01905eb703396b9358.bundle",
+        "objects/Android/levels_pack_009_assets_all_6358bc860ee889e13723ec4f0f97263f.bundle",
+        "objects/Android/levels_pack_010_assets_all_791405dc18a62ae05e6ec6b8f6a31f94.bundle",
+        "objects/Android/levels_pack_011_assets_all_831c31a8044373c7e65cb57211b37a99.bundle",
+        "objects/Android/levels_pack_012_assets_all_930a068419784a85257574e3ebfb25f4.bundle",
+        "objects/Android/levels_pack_013_assets_all_a7da9a6bae28282d170c551559002d38.bundle",
+        "objects/Android/levels_pack_014_assets_all_6651648c09d2e9a5b6fb43c7a63d0b76.bundle",
+        "objects/Android/levels_pack_015_assets_all_7ee5394e95c71614b10d7f4ab932f5f1.bundle",
+        "objects/Android/levels_pack_016_assets_all_8b17529433d244dd9ac46bb827d5b9df.bundle",
+        "objects/Android/levels_pack_017_assets_all_2993d2667fb88e7ec217df8de6964499.bundle",
+        "objects/Android/levels_pack_018_assets_all_1e3ce417e7b89558ce2f356590106af5.bundle",
+        "objects/Android/levels_pack_019_assets_all_c3f8a2d8c493cf6d477d1fb87be95100.bundle",
+        "objects/Android/levels_pack_020_assets_all_17ba6bf331a56d74dc5cadfe92a896f1.bundle",
+        "objects/Android/levels_pack_021_assets_all_548cbb4d45c2be5f88afd6705e486948.bundle",
+        "objects/Android/levels_pack_022_assets_all_95b803577cb0dd259adec9fb6b89a6a8.bundle",
+        "objects/Android/levels_pack_023_assets_all_3aa5fc300e63dde6d46de5a9c8289fb8.bundle",
+        "objects/Android/levels_pack_024_assets_all_db25bdd9713bbdb8dd45a713aa487255.bundle",
+        "objects/Android/levels_pack_025_assets_all_e22f8c4384867bdb803ef5f7e35e9ab3.bundle",
+        "objects/Android/levels_pack_026_assets_all_76840cf3beb2ab6ae84f740c9014f602.bundle",
+        "objects/Android/levels_pack_027_assets_all_c9227153c464724437056526abe15336.bundle",
+        "objects/Android/levels_pack_028_assets_all_91c3cec9d9dbed60e51cc408072515dd.bundle",
+        "objects/Android/levels_pack_029_assets_all_114ee70d310ce79654cd717f361b2c08.bundle",
+        "objects/Android/levels_pack_030_assets_all_c2b74e3a54c60ac2223be78243aef101.bundle",
+        "objects/Android/levels_pack_031_assets_all_f563fc2b5c5f440ea06363973e34839b.bundle",
+        "objects/Android/levels_pack_032_assets_all_eff0dfb5fdb1aeccd14d9584b9d6befb.bundle",
+        "objects/Android/levels_pack_033_assets_all_4edc4e0bb805972152a9845748bbec99.bundle",
+        "objects/Android/levels_pack_034_assets_all_f2dddcd1b3d7dc7447f461bd746f8f6d.bundle",
+        "objects/Android/levels_pack_035_assets_all_13f02138bafee22d9265b18da750964d.bundle",
+        "objects/Android/levels_pack_036_assets_all_68cdaae10d0aca4309405257797c7497.bundle",
+        "objects/Android/levels_pack_037_assets_all_6aa1a9769b3683e4c71489b3f3041c17.bundle",
+        "objects/Android/levels_pack_038_assets_all_fd6df9537cc6a70ffeacb1f774131cde.bundle",
+        "objects/Android/levels_pack_039_assets_all_db18b7347f040b4a3685464fe9729fb6.bundle",
+        "objects/Android/levels_pack_040_assets_all_f79c43c9130e0b744d62929702713d13.bundle",
+        "objects/Android/levels_pack_041_assets_all_e36da8d71647dfd080bffd7f93e013c8.bundle",
+        "objects/Android/levels_pack_042_assets_all_f5864802d0dc7f3664b834a7013c3aa9.bundle",
+        "objects/Android/levels_pack_043_assets_all_70ce2352dc66be4a8244ca59c01711f3.bundle",
+        "objects/Android/levels_pack_044_assets_all_853edb0f3f2ce0457774624d7a27da06.bundle",
+        "objects/Android/levels_pack_045_assets_all_10f5cc9ee751945516073b1374f6f66d.bundle",
+        "objects/Android/levels_pack_046_assets_all_df249e678f1abab9ccedf052fc8e3e31.bundle",
+        "objects/Android/levels_pack_047_assets_all_a915cd4c39feb44761337b366e9862e2.bundle",
+        "objects/Android/levels_pack_048_assets_all_967777a4762e07fd5beb516910dad835.bundle",
+        "objects/Android/levels_pack_049_assets_all_fe2311ca50469bddde4bf3e5076911e9.bundle",
+        "objects/Android/levels_pack_050_assets_all_8812819bb37d0e2c1122a92c6b78c666.bundle",
+        "objects/Android/levels_pack_051_assets_all_5fa69996584a01b75bd518d6d58216ca.bundle",
+        "objects/Android/levels_pack_052_assets_all_839c468b8d20c51981d214f4adc87277.bundle"
+    ]
+}
