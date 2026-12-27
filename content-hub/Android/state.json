@@ -4,9 +4,11 @@
         {
             "name": "production",
             "playerVersion": "0.3.0",
-            "current": "20261227-202329",
-            "history": [],
-            "updatedUtc": "2026-12-27T21:11:16.7258843Z"
+            "current": "20261227-214433",
+            "history": [
+                "20261227-202329"
+            ],
+            "updatedUtc": "2026-12-27T21:45:03.1993899Z"
         }
     ],
     "releases": [
@@ -20,11 +22,24 @@
                 "catalog_0.3.0.hash"
             ],
             "publishedUtc": "2026-12-27T21:11:16.7239579Z"
+        },
+        {
+            "id": "20261227-214433",
+            "kind": "full",
+            "baseId": "",
+            "playerVersion": "0.3.0",
+            "catalog": [
+                "catalog_0.3.0.bin",
+                "catalog_0.3.0.hash"
+            ],
+            "publishedUtc": "2026-12-27T21:45:03.1993899Z"
         }
     ],
     "files": [
         "catalogs/20261227-202329/Android/catalog_0.3.0.bin",
         "catalogs/20261227-202329/Android/catalog_0.3.0.hash",
+        "catalogs/20261227-214433/Android/catalog_0.3.0.bin",
+        "catalogs/20261227-214433/Android/catalog_0.3.0.hash",
         "objects/Android/campaign_catalog_assets_all_37347ebb5b77f170c75df8c0bb30d727.bundle",
         "objects/Android/levels_pack_001_assets_all_eadd131b378f957824aa6f7dc9449111.bundle",
         "objects/Android/levels_pack_002_assets_all_b9e29f0d325521da2d6c31059954bd5b.bundle",
