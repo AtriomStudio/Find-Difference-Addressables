@@ -4,9 +4,11 @@
         {
             "name": "production",
             "playerVersion": "0.3.0",
-            "current": "20261228-093842",
-            "history": [],
-            "updatedUtc": "2026-12-28T10:13:04.5142774Z"
+            "current": "20261228-110326",
+            "history": [
+                "20261228-093842"
+            ],
+            "updatedUtc": "2026-12-28T11:06:34.0692030Z"
         }
     ],
     "releases": [
@@ -20,11 +22,24 @@
                 "catalog_0.3.0.hash"
             ],
             "publishedUtc": "2026-12-28T10:13:04.5109112Z"
+        },
+        {
+            "id": "20261228-110326",
+            "kind": "full",
+            "baseId": "",
+            "playerVersion": "0.3.0",
+            "catalog": [
+                "catalog_0.3.0.bin",
+                "catalog_0.3.0.hash"
+            ],
+            "publishedUtc": "2026-12-28T11:06:34.0692030Z"
         }
     ],
     "files": [
         "catalogs/20261228-093842/Android/catalog_0.3.0.bin",
         "catalogs/20261228-093842/Android/catalog_0.3.0.hash",
+        "catalogs/20261228-110326/Android/catalog_0.3.0.bin",
+        "catalogs/20261228-110326/Android/catalog_0.3.0.hash",
         "objects/Android/campaign_catalog_assets_all_37347ebb5b77f170c75df8c0bb30d727.bundle",
         "objects/Android/levels_pack_001_assets_all_178a252852b67532feafafe34272bd83.bundle",
         "objects/Android/levels_pack_002_assets_all_7141655934b6ce5d3ac71ff01fa602e4.bundle",
@@ -35,6 +50,7 @@
         "objects/Android/levels_pack_007_assets_all_ad2b53c31f876058057b1effa1b113c4.bundle",
         "objects/Android/levels_pack_008_assets_all_ba7821be264d3b5e98867d343f5be388.bundle",
         "objects/Android/levels_pack_009_assets_all_53cae9f220ca7469307366fa23dde79d.bundle",
+        "objects/Android/levels_pack_010_assets_all_53caaaa6072cedbaaa4345b2b21666bb.bundle",
         "objects/Android/levels_pack_010_assets_all_70864a1a5bf561ac3234070cad02325f.bundle",
         "objects/Android/levels_pack_011_assets_all_8dc1131229a26a93f93dcb3e972e6b62.bundle",
         "objects/Android/levels_pack_012_assets_all_dc4ce8fb5a0cb76c191877d2b5b4afdf.bundle",
